@@ -1,6 +1,0 @@
-streamlit
-yfinance
-pandas
-feedparser
-groq
-google-genai
