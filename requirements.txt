@@ -1,0 +1,9 @@
+streamlit
+edge-tts
+yfinance
+pandas
+numpy
+feedparser
+requests
+groq
+google-genai
