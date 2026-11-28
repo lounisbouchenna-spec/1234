@@ -37,7 +37,7 @@ voix_ia = st.sidebar.selectbox(
         "fr-FR-RemyMultilingualNeural (Homme - Expressif)",
     ],
 )
-voice_code = voix_ia.split(" ")
+voice_code = voix_ia.split(" ")[0]
 
 st.sidebar.divider()
 st.sidebar.subheader("🔍 Actif personnalisé")
@@ -230,7 +230,7 @@ with tab1:
     st.subheader(f"🤖 Comité d'Investissement Multi-Agents — Actif : {custom_ticker}")
     st.caption("Posez votre question à la voix ou à l'écrit. Les 4 agents analysent les données en direct et vous répondent oralement.")
 
-    col_voice, col_text = st.columns()
+    col_voice, col_text = st.columns(2)
     with col_voice:
         audio_prompt = st.audio_input("🎤 Parlez au Comité IA")
     with col_text:
